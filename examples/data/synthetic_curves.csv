@@ -1,0 +1,1081 @@
+method,task,seed,step,accuracy
+Baseline,Task A,1,1000,0.1317
+Baseline,Task A,1,2000,0.2312
+Baseline,Task A,1,3000,0.3063
+Baseline,Task A,1,4000,0.3842
+Baseline,Task A,1,5000,0.4368
+Baseline,Task A,1,6000,0.5071
+Baseline,Task A,1,7000,0.5278
+Baseline,Task A,1,8000,0.5635
+Baseline,Task A,1,9000,0.5992
+Baseline,Task A,1,10000,0.6351
+Baseline,Task A,1,11000,0.6525
+Baseline,Task A,1,12000,0.6776
+Baseline,Task A,1,13000,0.6855
+Baseline,Task A,1,14000,0.6852
+Baseline,Task A,1,15000,0.7236
+Baseline,Task A,1,16000,0.6939
+Baseline,Task A,1,17000,0.7262
+Baseline,Task A,1,18000,0.7347
+Baseline,Task A,1,19000,0.7404
+Baseline,Task A,1,20000,0.7349
+Baseline,Task A,1,21000,0.7632
+Baseline,Task A,1,22000,0.7497
+Baseline,Task A,1,23000,0.7543
+Baseline,Task A,1,24000,0.7579
+Baseline,Task A,1,25000,0.7484
+Baseline,Task A,1,26000,0.7562
+Baseline,Task A,1,27000,0.7625
+Baseline,Task A,1,28000,0.7691
+Baseline,Task A,1,29000,0.7636
+Baseline,Task A,1,30000,0.7648
+Baseline,Task A,2,1000,0.1093
+Baseline,Task A,2,2000,0.2091
+Baseline,Task A,2,3000,0.2867
+Baseline,Task A,2,4000,0.3729
+Baseline,Task A,2,5000,0.429
+Baseline,Task A,2,6000,0.4738
+Baseline,Task A,2,7000,0.5255
+Baseline,Task A,2,8000,0.5647
+Baseline,Task A,2,9000,0.5814
+Baseline,Task A,2,10000,0.595
+Baseline,Task A,2,11000,0.639
+Baseline,Task A,2,12000,0.6485
+Baseline,Task A,2,13000,0.6812
+Baseline,Task A,2,14000,0.6797
+Baseline,Task A,2,15000,0.6882
+Baseline,Task A,2,16000,0.7025
+Baseline,Task A,2,17000,0.7136
+Baseline,Task A,2,18000,0.7154
+Baseline,Task A,2,19000,0.7274
+Baseline,Task A,2,20000,0.7204
+Baseline,Task A,2,21000,0.7242
+Baseline,Task A,2,22000,0.7397
+Baseline,Task A,2,23000,0.7428
+Baseline,Task A,2,24000,0.748
+Baseline,Task A,2,25000,0.7411
+Baseline,Task A,2,26000,0.7281
+Baseline,Task A,2,27000,0.7498
+Baseline,Task A,2,28000,0.7504
+Baseline,Task A,2,29000,0.7459
+Baseline,Task A,2,30000,0.7512
+Baseline,Task A,3,1000,0.1239
+Baseline,Task A,3,2000,0.2241
+Baseline,Task A,3,3000,0.3013
+Baseline,Task A,3,4000,0.3774
+Baseline,Task A,3,5000,0.4448
+Baseline,Task A,3,6000,0.475
+Baseline,Task A,3,7000,0.5341
+Baseline,Task A,3,8000,0.5756
+Baseline,Task A,3,9000,0.5954
+Baseline,Task A,3,10000,0.6164
+Baseline,Task A,3,11000,0.6408
+Baseline,Task A,3,12000,0.6543
+Baseline,Task A,3,13000,0.6914
+Baseline,Task A,3,14000,0.6951
+Baseline,Task A,3,15000,0.6989
+Baseline,Task A,3,16000,0.7246
+Baseline,Task A,3,17000,0.7247
+Baseline,Task A,3,18000,0.7287
+Baseline,Task A,3,19000,0.74
+Baseline,Task A,3,20000,0.7377
+Baseline,Task A,3,21000,0.7396
+Baseline,Task A,3,22000,0.7468
+Baseline,Task A,3,23000,0.757
+Baseline,Task A,3,24000,0.7526
+Baseline,Task A,3,25000,0.767
+Baseline,Task A,3,26000,0.7572
+Baseline,Task A,3,27000,0.7574
+Baseline,Task A,3,28000,0.7695
+Baseline,Task A,3,29000,0.7613
+Baseline,Task A,3,30000,0.7565
+Baseline,Task A,4,1000,0.125
+Baseline,Task A,4,2000,0.213
+Baseline,Task A,4,3000,0.3023
+Baseline,Task A,4,4000,0.3693
+Baseline,Task A,4,5000,0.4268
+Baseline,Task A,4,6000,0.4887
+Baseline,Task A,4,7000,0.5325
+Baseline,Task A,4,8000,0.5462
+Baseline,Task A,4,9000,0.5815
+Baseline,Task A,4,10000,0.6189
+Baseline,Task A,4,11000,0.6371
+Baseline,Task A,4,12000,0.6538
+Baseline,Task A,4,13000,0.6805
+Baseline,Task A,4,14000,0.6864
+Baseline,Task A,4,15000,0.704
+Baseline,Task A,4,16000,0.7151
+Baseline,Task A,4,17000,0.7143
+Baseline,Task A,4,18000,0.7281
+Baseline,Task A,4,19000,0.7277
+Baseline,Task A,4,20000,0.7425
+Baseline,Task A,4,21000,0.7332
+Baseline,Task A,4,22000,0.7595
+Baseline,Task A,4,23000,0.7458
+Baseline,Task A,4,24000,0.752
+Baseline,Task A,4,25000,0.7495
+Baseline,Task A,4,26000,0.7528
+Baseline,Task A,4,27000,0.7444
+Baseline,Task A,4,28000,0.7635
+Baseline,Task A,4,29000,0.7515
+Baseline,Task A,4,30000,0.7572
+Method C,Task A,1,1000,0.1387
+Method C,Task A,1,2000,0.2254
+Method C,Task A,1,3000,0.3092
+Method C,Task A,1,4000,0.3851
+Method C,Task A,1,5000,0.4588
+Method C,Task A,1,6000,0.5057
+Method C,Task A,1,7000,0.5498
+Method C,Task A,1,8000,0.5938
+Method C,Task A,1,9000,0.6177
+Method C,Task A,1,10000,0.6492
+Method C,Task A,1,11000,0.6713
+Method C,Task A,1,12000,0.6836
+Method C,Task A,1,13000,0.7132
+Method C,Task A,1,14000,0.7179
+Method C,Task A,1,15000,0.7238
+Method C,Task A,1,16000,0.7389
+Method C,Task A,1,17000,0.7435
+Method C,Task A,1,18000,0.7634
+Method C,Task A,1,19000,0.7698
+Method C,Task A,1,20000,0.7587
+Method C,Task A,1,21000,0.7709
+Method C,Task A,1,22000,0.78
+Method C,Task A,1,23000,0.7834
+Method C,Task A,1,24000,0.7874
+Method C,Task A,1,25000,0.7694
+Method C,Task A,1,26000,0.7856
+Method C,Task A,1,27000,0.7925
+Method C,Task A,1,28000,0.7907
+Method C,Task A,1,29000,0.7939
+Method C,Task A,1,30000,0.7928
+Method C,Task A,2,1000,0.1305
+Method C,Task A,2,2000,0.2447
+Method C,Task A,2,3000,0.3171
+Method C,Task A,2,4000,0.3847
+Method C,Task A,2,5000,0.4471
+Method C,Task A,2,6000,0.4961
+Method C,Task A,2,7000,0.5457
+Method C,Task A,2,8000,0.5796
+Method C,Task A,2,9000,0.616
+Method C,Task A,2,10000,0.6588
+Method C,Task A,2,11000,0.6689
+Method C,Task A,2,12000,0.6729
+Method C,Task A,2,13000,0.7049
+Method C,Task A,2,14000,0.7239
+Method C,Task A,2,15000,0.7376
+Method C,Task A,2,16000,0.7424
+Method C,Task A,2,17000,0.7514
+Method C,Task A,2,18000,0.7581
+Method C,Task A,2,19000,0.7435
+Method C,Task A,2,20000,0.778
+Method C,Task A,2,21000,0.7751
+Method C,Task A,2,22000,0.7654
+Method C,Task A,2,23000,0.7741
+Method C,Task A,2,24000,0.7852
+Method C,Task A,2,25000,0.7804
+Method C,Task A,2,26000,0.7773
+Method C,Task A,2,27000,0.7862
+Method C,Task A,2,28000,0.7922
+Method C,Task A,2,29000,0.7685
+Method C,Task A,2,30000,0.7684
+Method C,Task A,3,1000,0.1144
+Method C,Task A,3,2000,0.2193
+Method C,Task A,3,3000,0.3039
+Method C,Task A,3,4000,0.3798
+Method C,Task A,3,5000,0.4284
+Method C,Task A,3,6000,0.4846
+Method C,Task A,3,7000,0.5346
+Method C,Task A,3,8000,0.5727
+Method C,Task A,3,9000,0.6043
+Method C,Task A,3,10000,0.6442
+Method C,Task A,3,11000,0.6488
+Method C,Task A,3,12000,0.6833
+Method C,Task A,3,13000,0.6932
+Method C,Task A,3,14000,0.7114
+Method C,Task A,3,15000,0.7146
+Method C,Task A,3,16000,0.7227
+Method C,Task A,3,17000,0.7362
+Method C,Task A,3,18000,0.7416
+Method C,Task A,3,19000,0.7559
+Method C,Task A,3,20000,0.7591
+Method C,Task A,3,21000,0.7461
+Method C,Task A,3,22000,0.7648
+Method C,Task A,3,23000,0.7683
+Method C,Task A,3,24000,0.7565
+Method C,Task A,3,25000,0.7724
+Method C,Task A,3,26000,0.7667
+Method C,Task A,3,27000,0.768
+Method C,Task A,3,28000,0.7864
+Method C,Task A,3,29000,0.7783
+Method C,Task A,3,30000,0.7739
+Method C,Task A,4,1000,0.1107
+Method C,Task A,4,2000,0.2203
+Method C,Task A,4,3000,0.3063
+Method C,Task A,4,4000,0.3831
+Method C,Task A,4,5000,0.4324
+Method C,Task A,4,6000,0.4944
+Method C,Task A,4,7000,0.545
+Method C,Task A,4,8000,0.5701
+Method C,Task A,4,9000,0.6104
+Method C,Task A,4,10000,0.6348
+Method C,Task A,4,11000,0.6449
+Method C,Task A,4,12000,0.6769
+Method C,Task A,4,13000,0.687
+Method C,Task A,4,14000,0.7068
+Method C,Task A,4,15000,0.7204
+Method C,Task A,4,16000,0.7175
+Method C,Task A,4,17000,0.7442
+Method C,Task A,4,18000,0.7408
+Method C,Task A,4,19000,0.7551
+Method C,Task A,4,20000,0.7529
+Method C,Task A,4,21000,0.7687
+Method C,Task A,4,22000,0.7414
+Method C,Task A,4,23000,0.7537
+Method C,Task A,4,24000,0.7629
+Method C,Task A,4,25000,0.7613
+Method C,Task A,4,26000,0.7731
+Method C,Task A,4,27000,0.7563
+Method C,Task A,4,28000,0.761
+Method C,Task A,4,29000,0.7667
+Method C,Task A,4,30000,0.777
+Ours,Task A,1,1000,0.1288
+Ours,Task A,1,2000,0.2069
+Ours,Task A,1,3000,0.3116
+Ours,Task A,1,4000,0.3893
+Ours,Task A,1,5000,0.456
+Ours,Task A,1,6000,0.5079
+Ours,Task A,1,7000,0.5575
+Ours,Task A,1,8000,0.592
+Ours,Task A,1,9000,0.6289
+Ours,Task A,1,10000,0.6593
+Ours,Task A,1,11000,0.6742
+Ours,Task A,1,12000,0.6968
+Ours,Task A,1,13000,0.7221
+Ours,Task A,1,14000,0.7211
+Ours,Task A,1,15000,0.736
+Ours,Task A,1,16000,0.7609
+Ours,Task A,1,17000,0.7559
+Ours,Task A,1,18000,0.7645
+Ours,Task A,1,19000,0.7712
+Ours,Task A,1,20000,0.7866
+Ours,Task A,1,21000,0.7861
+Ours,Task A,1,22000,0.7808
+Ours,Task A,1,23000,0.7891
+Ours,Task A,1,24000,0.7961
+Ours,Task A,1,25000,0.8038
+Ours,Task A,1,26000,0.7956
+Ours,Task A,1,27000,0.7908
+Ours,Task A,1,28000,0.8067
+Ours,Task A,1,29000,0.7936
+Ours,Task A,1,30000,0.8059
+Ours,Task A,2,1000,0.1289
+Ours,Task A,2,2000,0.2307
+Ours,Task A,2,3000,0.3219
+Ours,Task A,2,4000,0.4044
+Ours,Task A,2,5000,0.4603
+Ours,Task A,2,6000,0.5216
+Ours,Task A,2,7000,0.5535
+Ours,Task A,2,8000,0.5964
+Ours,Task A,2,9000,0.6433
+Ours,Task A,2,10000,0.6542
+Ours,Task A,2,11000,0.6952
+Ours,Task A,2,12000,0.7071
+Ours,Task A,2,13000,0.7258
+Ours,Task A,2,14000,0.7273
+Ours,Task A,2,15000,0.7485
+Ours,Task A,2,16000,0.7583
+Ours,Task A,2,17000,0.778
+Ours,Task A,2,18000,0.7865
+Ours,Task A,2,19000,0.7879
+Ours,Task A,2,20000,0.7849
+Ours,Task A,2,21000,0.7965
+Ours,Task A,2,22000,0.8048
+Ours,Task A,2,23000,0.7988
+Ours,Task A,2,24000,0.8147
+Ours,Task A,2,25000,0.8043
+Ours,Task A,2,26000,0.8127
+Ours,Task A,2,27000,0.8162
+Ours,Task A,2,28000,0.8047
+Ours,Task A,2,29000,0.8188
+Ours,Task A,2,30000,0.8024
+Ours,Task A,3,1000,0.1486
+Ours,Task A,3,2000,0.2383
+Ours,Task A,3,3000,0.3425
+Ours,Task A,3,4000,0.4123
+Ours,Task A,3,5000,0.4823
+Ours,Task A,3,6000,0.5515
+Ours,Task A,3,7000,0.5909
+Ours,Task A,3,8000,0.6189
+Ours,Task A,3,9000,0.6572
+Ours,Task A,3,10000,0.6864
+Ours,Task A,3,11000,0.6977
+Ours,Task A,3,12000,0.7395
+Ours,Task A,3,13000,0.7381
+Ours,Task A,3,14000,0.7678
+Ours,Task A,3,15000,0.777
+Ours,Task A,3,16000,0.7813
+Ours,Task A,3,17000,0.7925
+Ours,Task A,3,18000,0.7986
+Ours,Task A,3,19000,0.8012
+Ours,Task A,3,20000,0.8005
+Ours,Task A,3,21000,0.8088
+Ours,Task A,3,22000,0.8123
+Ours,Task A,3,23000,0.8306
+Ours,Task A,3,24000,0.8138
+Ours,Task A,3,25000,0.8267
+Ours,Task A,3,26000,0.8324
+Ours,Task A,3,27000,0.8356
+Ours,Task A,3,28000,0.8391
+Ours,Task A,3,29000,0.8378
+Ours,Task A,3,30000,0.8251
+Ours,Task A,4,1000,0.1393
+Ours,Task A,4,2000,0.2479
+Ours,Task A,4,3000,0.3318
+Ours,Task A,4,4000,0.4076
+Ours,Task A,4,5000,0.4636
+Ours,Task A,4,6000,0.5368
+Ours,Task A,4,7000,0.5883
+Ours,Task A,4,8000,0.6121
+Ours,Task A,4,9000,0.6478
+Ours,Task A,4,10000,0.691
+Ours,Task A,4,11000,0.6928
+Ours,Task A,4,12000,0.7282
+Ours,Task A,4,13000,0.7388
+Ours,Task A,4,14000,0.7556
+Ours,Task A,4,15000,0.7725
+Ours,Task A,4,16000,0.7891
+Ours,Task A,4,17000,0.7831
+Ours,Task A,4,18000,0.7918
+Ours,Task A,4,19000,0.7993
+Ours,Task A,4,20000,0.8023
+Ours,Task A,4,21000,0.8185
+Ours,Task A,4,22000,0.8116
+Ours,Task A,4,23000,0.8103
+Ours,Task A,4,24000,0.815
+Ours,Task A,4,25000,0.8183
+Ours,Task A,4,26000,0.8267
+Ours,Task A,4,27000,0.8168
+Ours,Task A,4,28000,0.8278
+Ours,Task A,4,29000,0.8314
+Ours,Task A,4,30000,0.8212
+Baseline,Task B,1,1000,0.08
+Baseline,Task B,1,2000,0.1618
+Baseline,Task B,1,3000,0.2376
+Baseline,Task B,1,4000,0.2862
+Baseline,Task B,1,5000,0.3309
+Baseline,Task B,1,6000,0.377
+Baseline,Task B,1,7000,0.4069
+Baseline,Task B,1,8000,0.4213
+Baseline,Task B,1,9000,0.4564
+Baseline,Task B,1,10000,0.4839
+Baseline,Task B,1,11000,0.5015
+Baseline,Task B,1,12000,0.5266
+Baseline,Task B,1,13000,0.5255
+Baseline,Task B,1,14000,0.5282
+Baseline,Task B,1,15000,0.5452
+Baseline,Task B,1,16000,0.5584
+Baseline,Task B,1,17000,0.56
+Baseline,Task B,1,18000,0.5746
+Baseline,Task B,1,19000,0.5725
+Baseline,Task B,1,20000,0.5685
+Baseline,Task B,1,21000,0.5849
+Baseline,Task B,1,22000,0.5867
+Baseline,Task B,1,23000,0.5824
+Baseline,Task B,1,24000,0.5821
+Baseline,Task B,1,25000,0.5916
+Baseline,Task B,1,26000,0.5881
+Baseline,Task B,1,27000,0.5808
+Baseline,Task B,1,28000,0.5811
+Baseline,Task B,1,29000,0.5796
+Baseline,Task B,1,30000,0.5897
+Baseline,Task B,2,1000,0.0874
+Baseline,Task B,2,2000,0.1808
+Baseline,Task B,2,3000,0.2242
+Baseline,Task B,2,4000,0.2968
+Baseline,Task B,2,5000,0.3424
+Baseline,Task B,2,6000,0.3764
+Baseline,Task B,2,7000,0.4112
+Baseline,Task B,2,8000,0.4427
+Baseline,Task B,2,9000,0.4535
+Baseline,Task B,2,10000,0.4898
+Baseline,Task B,2,11000,0.5044
+Baseline,Task B,2,12000,0.5112
+Baseline,Task B,2,13000,0.5285
+Baseline,Task B,2,14000,0.5327
+Baseline,Task B,2,15000,0.5447
+Baseline,Task B,2,16000,0.5545
+Baseline,Task B,2,17000,0.5583
+Baseline,Task B,2,18000,0.5766
+Baseline,Task B,2,19000,0.5708
+Baseline,Task B,2,20000,0.5753
+Baseline,Task B,2,21000,0.5875
+Baseline,Task B,2,22000,0.5764
+Baseline,Task B,2,23000,0.5949
+Baseline,Task B,2,24000,0.5802
+Baseline,Task B,2,25000,0.5916
+Baseline,Task B,2,26000,0.5864
+Baseline,Task B,2,27000,0.59
+Baseline,Task B,2,28000,0.5911
+Baseline,Task B,2,29000,0.5843
+Baseline,Task B,2,30000,0.5934
+Baseline,Task B,3,1000,0.0849
+Baseline,Task B,3,2000,0.1576
+Baseline,Task B,3,3000,0.2295
+Baseline,Task B,3,4000,0.3016
+Baseline,Task B,3,5000,0.3321
+Baseline,Task B,3,6000,0.3692
+Baseline,Task B,3,7000,0.4106
+Baseline,Task B,3,8000,0.4301
+Baseline,Task B,3,9000,0.4465
+Baseline,Task B,3,10000,0.4855
+Baseline,Task B,3,11000,0.4975
+Baseline,Task B,3,12000,0.5026
+Baseline,Task B,3,13000,0.5255
+Baseline,Task B,3,14000,0.5285
+Baseline,Task B,3,15000,0.5288
+Baseline,Task B,3,16000,0.5501
+Baseline,Task B,3,17000,0.5461
+Baseline,Task B,3,18000,0.5645
+Baseline,Task B,3,19000,0.5622
+Baseline,Task B,3,20000,0.5745
+Baseline,Task B,3,21000,0.574
+Baseline,Task B,3,22000,0.5691
+Baseline,Task B,3,23000,0.5853
+Baseline,Task B,3,24000,0.5752
+Baseline,Task B,3,25000,0.5786
+Baseline,Task B,3,26000,0.5969
+Baseline,Task B,3,27000,0.6008
+Baseline,Task B,3,28000,0.5759
+Baseline,Task B,3,29000,0.5806
+Baseline,Task B,3,30000,0.5695
+Baseline,Task B,4,1000,0.0917
+Baseline,Task B,4,2000,0.157
+Baseline,Task B,4,3000,0.2394
+Baseline,Task B,4,4000,0.2894
+Baseline,Task B,4,5000,0.3269
+Baseline,Task B,4,6000,0.3733
+Baseline,Task B,4,7000,0.4025
+Baseline,Task B,4,8000,0.4442
+Baseline,Task B,4,9000,0.4566
+Baseline,Task B,4,10000,0.478
+Baseline,Task B,4,11000,0.4916
+Baseline,Task B,4,12000,0.5096
+Baseline,Task B,4,13000,0.5108
+Baseline,Task B,4,14000,0.5234
+Baseline,Task B,4,15000,0.5472
+Baseline,Task B,4,16000,0.5476
+Baseline,Task B,4,17000,0.5619
+Baseline,Task B,4,18000,0.5712
+Baseline,Task B,4,19000,0.5564
+Baseline,Task B,4,20000,0.5683
+Baseline,Task B,4,21000,0.5727
+Baseline,Task B,4,22000,0.5758
+Baseline,Task B,4,23000,0.5797
+Baseline,Task B,4,24000,0.5798
+Baseline,Task B,4,25000,0.5793
+Baseline,Task B,4,26000,0.5828
+Baseline,Task B,4,27000,0.5918
+Baseline,Task B,4,28000,0.5809
+Baseline,Task B,4,29000,0.5852
+Baseline,Task B,4,30000,0.5737
+Method C,Task B,1,1000,0.0778
+Method C,Task B,1,2000,0.1598
+Method C,Task B,1,3000,0.2403
+Method C,Task B,1,4000,0.281
+Method C,Task B,1,5000,0.3313
+Method C,Task B,1,6000,0.3771
+Method C,Task B,1,7000,0.4204
+Method C,Task B,1,8000,0.4361
+Method C,Task B,1,9000,0.4607
+Method C,Task B,1,10000,0.4943
+Method C,Task B,1,11000,0.5242
+Method C,Task B,1,12000,0.5068
+Method C,Task B,1,13000,0.5357
+Method C,Task B,1,14000,0.5325
+Method C,Task B,1,15000,0.5558
+Method C,Task B,1,16000,0.5672
+Method C,Task B,1,17000,0.5679
+Method C,Task B,1,18000,0.5788
+Method C,Task B,1,19000,0.5812
+Method C,Task B,1,20000,0.5913
+Method C,Task B,1,21000,0.5805
+Method C,Task B,1,22000,0.5993
+Method C,Task B,1,23000,0.5936
+Method C,Task B,1,24000,0.5839
+Method C,Task B,1,25000,0.5833
+Method C,Task B,1,26000,0.5964
+Method C,Task B,1,27000,0.6004
+Method C,Task B,1,28000,0.5907
+Method C,Task B,1,29000,0.6041
+Method C,Task B,1,30000,0.5981
+Method C,Task B,2,1000,0.1002
+Method C,Task B,2,2000,0.1711
+Method C,Task B,2,3000,0.2523
+Method C,Task B,2,4000,0.3023
+Method C,Task B,2,5000,0.3231
+Method C,Task B,2,6000,0.3865
+Method C,Task B,2,7000,0.4193
+Method C,Task B,2,8000,0.4555
+Method C,Task B,2,9000,0.4806
+Method C,Task B,2,10000,0.5092
+Method C,Task B,2,11000,0.5093
+Method C,Task B,2,12000,0.5307
+Method C,Task B,2,13000,0.5487
+Method C,Task B,2,14000,0.5485
+Method C,Task B,2,15000,0.562
+Method C,Task B,2,16000,0.5634
+Method C,Task B,2,17000,0.5633
+Method C,Task B,2,18000,0.5775
+Method C,Task B,2,19000,0.5987
+Method C,Task B,2,20000,0.5915
+Method C,Task B,2,21000,0.5968
+Method C,Task B,2,22000,0.5917
+Method C,Task B,2,23000,0.5967
+Method C,Task B,2,24000,0.5985
+Method C,Task B,2,25000,0.6122
+Method C,Task B,2,26000,0.599
+Method C,Task B,2,27000,0.608
+Method C,Task B,2,28000,0.59
+Method C,Task B,2,29000,0.5977
+Method C,Task B,2,30000,0.6095
+Method C,Task B,3,1000,0.1004
+Method C,Task B,3,2000,0.1781
+Method C,Task B,3,3000,0.2445
+Method C,Task B,3,4000,0.2915
+Method C,Task B,3,5000,0.3665
+Method C,Task B,3,6000,0.3913
+Method C,Task B,3,7000,0.4346
+Method C,Task B,3,8000,0.4652
+Method C,Task B,3,9000,0.4769
+Method C,Task B,3,10000,0.4861
+Method C,Task B,3,11000,0.5124
+Method C,Task B,3,12000,0.5442
+Method C,Task B,3,13000,0.5481
+Method C,Task B,3,14000,0.5641
+Method C,Task B,3,15000,0.5582
+Method C,Task B,3,16000,0.5701
+Method C,Task B,3,17000,0.5893
+Method C,Task B,3,18000,0.5749
+Method C,Task B,3,19000,0.5874
+Method C,Task B,3,20000,0.5834
+Method C,Task B,3,21000,0.5899
+Method C,Task B,3,22000,0.5988
+Method C,Task B,3,23000,0.6064
+Method C,Task B,3,24000,0.6062
+Method C,Task B,3,25000,0.6034
+Method C,Task B,3,26000,0.5983
+Method C,Task B,3,27000,0.6059
+Method C,Task B,3,28000,0.6034
+Method C,Task B,3,29000,0.6092
+Method C,Task B,3,30000,0.6137
+Method C,Task B,4,1000,0.0874
+Method C,Task B,4,2000,0.1825
+Method C,Task B,4,3000,0.2516
+Method C,Task B,4,4000,0.3131
+Method C,Task B,4,5000,0.3516
+Method C,Task B,4,6000,0.4007
+Method C,Task B,4,7000,0.4241
+Method C,Task B,4,8000,0.4686
+Method C,Task B,4,9000,0.482
+Method C,Task B,4,10000,0.5049
+Method C,Task B,4,11000,0.5165
+Method C,Task B,4,12000,0.5328
+Method C,Task B,4,13000,0.5512
+Method C,Task B,4,14000,0.5654
+Method C,Task B,4,15000,0.5642
+Method C,Task B,4,16000,0.5862
+Method C,Task B,4,17000,0.5849
+Method C,Task B,4,18000,0.5897
+Method C,Task B,4,19000,0.5988
+Method C,Task B,4,20000,0.5949
+Method C,Task B,4,21000,0.5992
+Method C,Task B,4,22000,0.6144
+Method C,Task B,4,23000,0.6033
+Method C,Task B,4,24000,0.6134
+Method C,Task B,4,25000,0.6072
+Method C,Task B,4,26000,0.6064
+Method C,Task B,4,27000,0.6075
+Method C,Task B,4,28000,0.6052
+Method C,Task B,4,29000,0.6169
+Method C,Task B,4,30000,0.6127
+Ours,Task B,1,1000,0.1091
+Ours,Task B,1,2000,0.1846
+Ours,Task B,1,3000,0.2657
+Ours,Task B,1,4000,0.3124
+Ours,Task B,1,5000,0.367
+Ours,Task B,1,6000,0.4256
+Ours,Task B,1,7000,0.4521
+Ours,Task B,1,8000,0.4818
+Ours,Task B,1,9000,0.503
+Ours,Task B,1,10000,0.521
+Ours,Task B,1,11000,0.5499
+Ours,Task B,1,12000,0.5657
+Ours,Task B,1,13000,0.5719
+Ours,Task B,1,14000,0.5621
+Ours,Task B,1,15000,0.5937
+Ours,Task B,1,16000,0.6002
+Ours,Task B,1,17000,0.6005
+Ours,Task B,1,18000,0.6123
+Ours,Task B,1,19000,0.6087
+Ours,Task B,1,20000,0.6197
+Ours,Task B,1,21000,0.6345
+Ours,Task B,1,22000,0.6361
+Ours,Task B,1,23000,0.6345
+Ours,Task B,1,24000,0.6175
+Ours,Task B,1,25000,0.6283
+Ours,Task B,1,26000,0.6494
+Ours,Task B,1,27000,0.6559
+Ours,Task B,1,28000,0.6412
+Ours,Task B,1,29000,0.6461
+Ours,Task B,1,30000,0.6376
+Ours,Task B,2,1000,0.1036
+Ours,Task B,2,2000,0.1709
+Ours,Task B,2,3000,0.2492
+Ours,Task B,2,4000,0.3203
+Ours,Task B,2,5000,0.3658
+Ours,Task B,2,6000,0.4075
+Ours,Task B,2,7000,0.4459
+Ours,Task B,2,8000,0.4745
+Ours,Task B,2,9000,0.5014
+Ours,Task B,2,10000,0.5183
+Ours,Task B,2,11000,0.5323
+Ours,Task B,2,12000,0.5534
+Ours,Task B,2,13000,0.5746
+Ours,Task B,2,14000,0.5901
+Ours,Task B,2,15000,0.596
+Ours,Task B,2,16000,0.5985
+Ours,Task B,2,17000,0.5946
+Ours,Task B,2,18000,0.6017
+Ours,Task B,2,19000,0.6126
+Ours,Task B,2,20000,0.6201
+Ours,Task B,2,21000,0.6274
+Ours,Task B,2,22000,0.6165
+Ours,Task B,2,23000,0.6291
+Ours,Task B,2,24000,0.6282
+Ours,Task B,2,25000,0.6215
+Ours,Task B,2,26000,0.6315
+Ours,Task B,2,27000,0.6279
+Ours,Task B,2,28000,0.6302
+Ours,Task B,2,29000,0.6486
+Ours,Task B,2,30000,0.6298
+Ours,Task B,3,1000,0.0959
+Ours,Task B,3,2000,0.1814
+Ours,Task B,3,3000,0.2579
+Ours,Task B,3,4000,0.2953
+Ours,Task B,3,5000,0.3644
+Ours,Task B,3,6000,0.4064
+Ours,Task B,3,7000,0.4433
+Ours,Task B,3,8000,0.468
+Ours,Task B,3,9000,0.4953
+Ours,Task B,3,10000,0.5101
+Ours,Task B,3,11000,0.5428
+Ours,Task B,3,12000,0.5479
+Ours,Task B,3,13000,0.562
+Ours,Task B,3,14000,0.5686
+Ours,Task B,3,15000,0.5706
+Ours,Task B,3,16000,0.5925
+Ours,Task B,3,17000,0.5944
+Ours,Task B,3,18000,0.6117
+Ours,Task B,3,19000,0.6078
+Ours,Task B,3,20000,0.6032
+Ours,Task B,3,21000,0.62
+Ours,Task B,3,22000,0.6301
+Ours,Task B,3,23000,0.625
+Ours,Task B,3,24000,0.6286
+Ours,Task B,3,25000,0.6313
+Ours,Task B,3,26000,0.6138
+Ours,Task B,3,27000,0.641
+Ours,Task B,3,28000,0.6376
+Ours,Task B,3,29000,0.6281
+Ours,Task B,3,30000,0.6331
+Ours,Task B,4,1000,0.1001
+Ours,Task B,4,2000,0.1711
+Ours,Task B,4,3000,0.2589
+Ours,Task B,4,4000,0.3126
+Ours,Task B,4,5000,0.3534
+Ours,Task B,4,6000,0.4208
+Ours,Task B,4,7000,0.4444
+Ours,Task B,4,8000,0.4824
+Ours,Task B,4,9000,0.4827
+Ours,Task B,4,10000,0.5265
+Ours,Task B,4,11000,0.5508
+Ours,Task B,4,12000,0.5619
+Ours,Task B,4,13000,0.5807
+Ours,Task B,4,14000,0.5888
+Ours,Task B,4,15000,0.5945
+Ours,Task B,4,16000,0.6089
+Ours,Task B,4,17000,0.6234
+Ours,Task B,4,18000,0.6029
+Ours,Task B,4,19000,0.6231
+Ours,Task B,4,20000,0.6243
+Ours,Task B,4,21000,0.6208
+Ours,Task B,4,22000,0.6366
+Ours,Task B,4,23000,0.6425
+Ours,Task B,4,24000,0.6335
+Ours,Task B,4,25000,0.6453
+Ours,Task B,4,26000,0.6394
+Ours,Task B,4,27000,0.6227
+Ours,Task B,4,28000,0.6436
+Ours,Task B,4,29000,0.6364
+Ours,Task B,4,30000,0.637
+Baseline,Task C,1,1000,0.0983
+Baseline,Task C,1,2000,0.1854
+Baseline,Task C,1,3000,0.2573
+Baseline,Task C,1,4000,0.327
+Baseline,Task C,1,5000,0.3735
+Baseline,Task C,1,6000,0.4028
+Baseline,Task C,1,7000,0.4496
+Baseline,Task C,1,8000,0.4829
+Baseline,Task C,1,9000,0.5098
+Baseline,Task C,1,10000,0.5335
+Baseline,Task C,1,11000,0.5457
+Baseline,Task C,1,12000,0.5537
+Baseline,Task C,1,13000,0.5729
+Baseline,Task C,1,14000,0.5932
+Baseline,Task C,1,15000,0.6022
+Baseline,Task C,1,16000,0.6141
+Baseline,Task C,1,17000,0.6136
+Baseline,Task C,1,18000,0.6302
+Baseline,Task C,1,19000,0.6293
+Baseline,Task C,1,20000,0.6266
+Baseline,Task C,1,21000,0.6322
+Baseline,Task C,1,22000,0.6457
+Baseline,Task C,1,23000,0.6407
+Baseline,Task C,1,24000,0.6417
+Baseline,Task C,1,25000,0.6411
+Baseline,Task C,1,26000,0.6499
+Baseline,Task C,1,27000,0.6354
+Baseline,Task C,1,28000,0.6414
+Baseline,Task C,1,29000,0.649
+Baseline,Task C,1,30000,0.6485
+Baseline,Task C,2,1000,0.0926
+Baseline,Task C,2,2000,0.1997
+Baseline,Task C,2,3000,0.2661
+Baseline,Task C,2,4000,0.3343
+Baseline,Task C,2,5000,0.3796
+Baseline,Task C,2,6000,0.4314
+Baseline,Task C,2,7000,0.4564
+Baseline,Task C,2,8000,0.4928
+Baseline,Task C,2,9000,0.5327
+Baseline,Task C,2,10000,0.5456
+Baseline,Task C,2,11000,0.5636
+Baseline,Task C,2,12000,0.5768
+Baseline,Task C,2,13000,0.5936
+Baseline,Task C,2,14000,0.6149
+Baseline,Task C,2,15000,0.6078
+Baseline,Task C,2,16000,0.63
+Baseline,Task C,2,17000,0.6156
+Baseline,Task C,2,18000,0.6425
+Baseline,Task C,2,19000,0.6422
+Baseline,Task C,2,20000,0.6409
+Baseline,Task C,2,21000,0.6484
+Baseline,Task C,2,22000,0.6528
+Baseline,Task C,2,23000,0.6512
+Baseline,Task C,2,24000,0.6524
+Baseline,Task C,2,25000,0.6635
+Baseline,Task C,2,26000,0.6587
+Baseline,Task C,2,27000,0.6627
+Baseline,Task C,2,28000,0.6666
+Baseline,Task C,2,29000,0.6554
+Baseline,Task C,2,30000,0.6608
+Baseline,Task C,3,1000,0.0811
+Baseline,Task C,3,2000,0.1739
+Baseline,Task C,3,3000,0.2481
+Baseline,Task C,3,4000,0.3193
+Baseline,Task C,3,5000,0.3739
+Baseline,Task C,3,6000,0.4046
+Baseline,Task C,3,7000,0.4395
+Baseline,Task C,3,8000,0.4779
+Baseline,Task C,3,9000,0.5058
+Baseline,Task C,3,10000,0.5312
+Baseline,Task C,3,11000,0.5397
+Baseline,Task C,3,12000,0.575
+Baseline,Task C,3,13000,0.5763
+Baseline,Task C,3,14000,0.5877
+Baseline,Task C,3,15000,0.6002
+Baseline,Task C,3,16000,0.5986
+Baseline,Task C,3,17000,0.617
+Baseline,Task C,3,18000,0.6233
+Baseline,Task C,3,19000,0.6115
+Baseline,Task C,3,20000,0.6338
+Baseline,Task C,3,21000,0.638
+Baseline,Task C,3,22000,0.6232
+Baseline,Task C,3,23000,0.6281
+Baseline,Task C,3,24000,0.6481
+Baseline,Task C,3,25000,0.6385
+Baseline,Task C,3,26000,0.6452
+Baseline,Task C,3,27000,0.6391
+Baseline,Task C,3,28000,0.6421
+Baseline,Task C,3,29000,0.6485
+Baseline,Task C,3,30000,0.6547
+Baseline,Task C,4,1000,0.1131
+Baseline,Task C,4,2000,0.1888
+Baseline,Task C,4,3000,0.2817
+Baseline,Task C,4,4000,0.3289
+Baseline,Task C,4,5000,0.3834
+Baseline,Task C,4,6000,0.4303
+Baseline,Task C,4,7000,0.4652
+Baseline,Task C,4,8000,0.4927
+Baseline,Task C,4,9000,0.5389
+Baseline,Task C,4,10000,0.5396
+Baseline,Task C,4,11000,0.5647
+Baseline,Task C,4,12000,0.588
+Baseline,Task C,4,13000,0.5978
+Baseline,Task C,4,14000,0.6083
+Baseline,Task C,4,15000,0.6086
+Baseline,Task C,4,16000,0.6304
+Baseline,Task C,4,17000,0.6371
+Baseline,Task C,4,18000,0.6415
+Baseline,Task C,4,19000,0.6445
+Baseline,Task C,4,20000,0.6369
+Baseline,Task C,4,21000,0.6602
+Baseline,Task C,4,22000,0.6578
+Baseline,Task C,4,23000,0.6584
+Baseline,Task C,4,24000,0.6728
+Baseline,Task C,4,25000,0.66
+Baseline,Task C,4,26000,0.6544
+Baseline,Task C,4,27000,0.6487
+Baseline,Task C,4,28000,0.6699
+Baseline,Task C,4,29000,0.6687
+Baseline,Task C,4,30000,0.677
+Method C,Task C,1,1000,0.1001
+Method C,Task C,1,2000,0.1823
+Method C,Task C,1,3000,0.2586
+Method C,Task C,1,4000,0.3335
+Method C,Task C,1,5000,0.3874
+Method C,Task C,1,6000,0.4231
+Method C,Task C,1,7000,0.4714
+Method C,Task C,1,8000,0.4959
+Method C,Task C,1,9000,0.5266
+Method C,Task C,1,10000,0.5581
+Method C,Task C,1,11000,0.5654
+Method C,Task C,1,12000,0.5878
+Method C,Task C,1,13000,0.6107
+Method C,Task C,1,14000,0.6151
+Method C,Task C,1,15000,0.6199
+Method C,Task C,1,16000,0.6402
+Method C,Task C,1,17000,0.6292
+Method C,Task C,1,18000,0.6459
+Method C,Task C,1,19000,0.6572
+Method C,Task C,1,20000,0.6634
+Method C,Task C,1,21000,0.6748
+Method C,Task C,1,22000,0.6525
+Method C,Task C,1,23000,0.6692
+Method C,Task C,1,24000,0.6664
+Method C,Task C,1,25000,0.6621
+Method C,Task C,1,26000,0.6722
+Method C,Task C,1,27000,0.6728
+Method C,Task C,1,28000,0.673
+Method C,Task C,1,29000,0.6841
+Method C,Task C,1,30000,0.677
+Method C,Task C,2,1000,0.1145
+Method C,Task C,2,2000,0.1928
+Method C,Task C,2,3000,0.2686
+Method C,Task C,2,4000,0.3292
+Method C,Task C,2,5000,0.3869
+Method C,Task C,2,6000,0.4321
+Method C,Task C,2,7000,0.4762
+Method C,Task C,2,8000,0.5043
+Method C,Task C,2,9000,0.5187
+Method C,Task C,2,10000,0.5517
+Method C,Task C,2,11000,0.5822
+Method C,Task C,2,12000,0.5794
+Method C,Task C,2,13000,0.5972
+Method C,Task C,2,14000,0.6103
+Method C,Task C,2,15000,0.6282
+Method C,Task C,2,16000,0.6163
+Method C,Task C,2,17000,0.6301
+Method C,Task C,2,18000,0.6481
+Method C,Task C,2,19000,0.6557
+Method C,Task C,2,20000,0.646
+Method C,Task C,2,21000,0.6652
+Method C,Task C,2,22000,0.6593
+Method C,Task C,2,23000,0.6769
+Method C,Task C,2,24000,0.6718
+Method C,Task C,2,25000,0.655
+Method C,Task C,2,26000,0.6784
+Method C,Task C,2,27000,0.6682
+Method C,Task C,2,28000,0.6709
+Method C,Task C,2,29000,0.6897
+Method C,Task C,2,30000,0.6843
+Method C,Task C,3,1000,0.1032
+Method C,Task C,3,2000,0.2066
+Method C,Task C,3,3000,0.2744
+Method C,Task C,3,4000,0.3404
+Method C,Task C,3,5000,0.3916
+Method C,Task C,3,6000,0.4378
+Method C,Task C,3,7000,0.4802
+Method C,Task C,3,8000,0.5039
+Method C,Task C,3,9000,0.5355
+Method C,Task C,3,10000,0.5691
+Method C,Task C,3,11000,0.5818
+Method C,Task C,3,12000,0.5972
+Method C,Task C,3,13000,0.6123
+Method C,Task C,3,14000,0.6126
+Method C,Task C,3,15000,0.641
+Method C,Task C,3,16000,0.6345
+Method C,Task C,3,17000,0.6435
+Method C,Task C,3,18000,0.6502
+Method C,Task C,3,19000,0.6555
+Method C,Task C,3,20000,0.6591
+Method C,Task C,3,21000,0.6628
+Method C,Task C,3,22000,0.6696
+Method C,Task C,3,23000,0.6738
+Method C,Task C,3,24000,0.692
+Method C,Task C,3,25000,0.6823
+Method C,Task C,3,26000,0.6867
+Method C,Task C,3,27000,0.6813
+Method C,Task C,3,28000,0.6821
+Method C,Task C,3,29000,0.6768
+Method C,Task C,3,30000,0.6814
+Method C,Task C,4,1000,0.1085
+Method C,Task C,4,2000,0.1793
+Method C,Task C,4,3000,0.2561
+Method C,Task C,4,4000,0.3225
+Method C,Task C,4,5000,0.3746
+Method C,Task C,4,6000,0.4215
+Method C,Task C,4,7000,0.4743
+Method C,Task C,4,8000,0.4986
+Method C,Task C,4,9000,0.5334
+Method C,Task C,4,10000,0.5506
+Method C,Task C,4,11000,0.5665
+Method C,Task C,4,12000,0.5902
+Method C,Task C,4,13000,0.6063
+Method C,Task C,4,14000,0.6264
+Method C,Task C,4,15000,0.6164
+Method C,Task C,4,16000,0.624
+Method C,Task C,4,17000,0.6365
+Method C,Task C,4,18000,0.6587
+Method C,Task C,4,19000,0.6487
+Method C,Task C,4,20000,0.6496
+Method C,Task C,4,21000,0.6524
+Method C,Task C,4,22000,0.6526
+Method C,Task C,4,23000,0.6667
+Method C,Task C,4,24000,0.6573
+Method C,Task C,4,25000,0.6717
+Method C,Task C,4,26000,0.6659
+Method C,Task C,4,27000,0.667
+Method C,Task C,4,28000,0.6752
+Method C,Task C,4,29000,0.6702
+Method C,Task C,4,30000,0.6708
+Ours,Task C,1,1000,0.0991
+Ours,Task C,1,2000,0.1857
+Ours,Task C,1,3000,0.2757
+Ours,Task C,1,4000,0.346
+Ours,Task C,1,5000,0.4027
+Ours,Task C,1,6000,0.4436
+Ours,Task C,1,7000,0.4804
+Ours,Task C,1,8000,0.5114
+Ours,Task C,1,9000,0.5545
+Ours,Task C,1,10000,0.5806
+Ours,Task C,1,11000,0.5974
+Ours,Task C,1,12000,0.6135
+Ours,Task C,1,13000,0.6163
+Ours,Task C,1,14000,0.6375
+Ours,Task C,1,15000,0.6449
+Ours,Task C,1,16000,0.6443
+Ours,Task C,1,17000,0.6645
+Ours,Task C,1,18000,0.6663
+Ours,Task C,1,19000,0.6725
+Ours,Task C,1,20000,0.6833
+Ours,Task C,1,21000,0.6917
+Ours,Task C,1,22000,0.6843
+Ours,Task C,1,23000,0.688
+Ours,Task C,1,24000,0.6929
+Ours,Task C,1,25000,0.687
+Ours,Task C,1,26000,0.7024
+Ours,Task C,1,27000,0.6914
+Ours,Task C,1,28000,0.7063
+Ours,Task C,1,29000,0.6941
+Ours,Task C,1,30000,0.6906
+Ours,Task C,2,1000,0.1063
+Ours,Task C,2,2000,0.1988
+Ours,Task C,2,3000,0.2722
+Ours,Task C,2,4000,0.3572
+Ours,Task C,2,5000,0.3959
+Ours,Task C,2,6000,0.4543
+Ours,Task C,2,7000,0.4878
+Ours,Task C,2,8000,0.5165
+Ours,Task C,2,9000,0.5568
+Ours,Task C,2,10000,0.5818
+Ours,Task C,2,11000,0.5948
+Ours,Task C,2,12000,0.6047
+Ours,Task C,2,13000,0.6291
+Ours,Task C,2,14000,0.6522
+Ours,Task C,2,15000,0.6532
+Ours,Task C,2,16000,0.651
+Ours,Task C,2,17000,0.6725
+Ours,Task C,2,18000,0.6754
+Ours,Task C,2,19000,0.6821
+Ours,Task C,2,20000,0.6902
+Ours,Task C,2,21000,0.6879
+Ours,Task C,2,22000,0.6928
+Ours,Task C,2,23000,0.6944
+Ours,Task C,2,24000,0.7
+Ours,Task C,2,25000,0.699
+Ours,Task C,2,26000,0.7088
+Ours,Task C,2,27000,0.697
+Ours,Task C,2,28000,0.7158
+Ours,Task C,2,29000,0.7101
+Ours,Task C,2,30000,0.7177
+Ours,Task C,3,1000,0.1018
+Ours,Task C,3,2000,0.196
+Ours,Task C,3,3000,0.2815
+Ours,Task C,3,4000,0.3427
+Ours,Task C,3,5000,0.4146
+Ours,Task C,3,6000,0.4409
+Ours,Task C,3,7000,0.4943
+Ours,Task C,3,8000,0.5294
+Ours,Task C,3,9000,0.5653
+Ours,Task C,3,10000,0.5867
+Ours,Task C,3,11000,0.5903
+Ours,Task C,3,12000,0.6062
+Ours,Task C,3,13000,0.6269
+Ours,Task C,3,14000,0.6545
+Ours,Task C,3,15000,0.6533
+Ours,Task C,3,16000,0.6654
+Ours,Task C,3,17000,0.6712
+Ours,Task C,3,18000,0.6661
+Ours,Task C,3,19000,0.6865
+Ours,Task C,3,20000,0.6883
+Ours,Task C,3,21000,0.6928
+Ours,Task C,3,22000,0.6794
+Ours,Task C,3,23000,0.7031
+Ours,Task C,3,24000,0.7137
+Ours,Task C,3,25000,0.6944
+Ours,Task C,3,26000,0.7016
+Ours,Task C,3,27000,0.7039
+Ours,Task C,3,28000,0.703
+Ours,Task C,3,29000,0.7045
+Ours,Task C,3,30000,0.7239
+Ours,Task C,4,1000,0.1032
+Ours,Task C,4,2000,0.2006
+Ours,Task C,4,3000,0.2884
+Ours,Task C,4,4000,0.3397
+Ours,Task C,4,5000,0.3993
+Ours,Task C,4,6000,0.4541
+Ours,Task C,4,7000,0.4837
+Ours,Task C,4,8000,0.5232
+Ours,Task C,4,9000,0.5737
+Ours,Task C,4,10000,0.5768
+Ours,Task C,4,11000,0.597
+Ours,Task C,4,12000,0.6046
+Ours,Task C,4,13000,0.6252
+Ours,Task C,4,14000,0.6444
+Ours,Task C,4,15000,0.6469
+Ours,Task C,4,16000,0.6568
+Ours,Task C,4,17000,0.659
+Ours,Task C,4,18000,0.6764
+Ours,Task C,4,19000,0.6781
+Ours,Task C,4,20000,0.677
+Ours,Task C,4,21000,0.6929
+Ours,Task C,4,22000,0.6907
+Ours,Task C,4,23000,0.6968
+Ours,Task C,4,24000,0.7051
+Ours,Task C,4,25000,0.6997
+Ours,Task C,4,26000,0.6882
+Ours,Task C,4,27000,0.7101
+Ours,Task C,4,28000,0.7033
+Ours,Task C,4,29000,0.7122
+Ours,Task C,4,30000,0.6981

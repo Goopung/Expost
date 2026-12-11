@@ -1,0 +1,48 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "expost"
+version = "0.1.0"
+description = "From experiment results to the tables and figures of a paper: statistics, significance tests, venue-sized figures, journal palettes and chart recommendations."
+readme = "README.md"
+requires-python = ">=3.8"
+# Put your name here before you publish the package (and in LICENSE).
+authors = [{ name = "Feng Gao" }]
+keywords = ["matplotlib", "statistics", "significance test", "t-test", "latex", "booktabs", "figures", "palette",
+            "colorblind", "machine learning", "experiments", "reproducibility"]
+# The licence is declared with a classifier, not with `license = "MIT"`: the short form needs setuptools 77,
+# which no longer runs on Python 3.8. Newer setuptools print a deprecation note about the classifier; the
+# build still works. Once Python 3.8 is dropped, replace the classifier with `license = "MIT"`.
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Topic :: Scientific/Engineering",
+    "Topic :: Scientific/Engineering :: Visualization",
+    "Framework :: Matplotlib",
+]
+dependencies = [
+    "numpy>=1.20",
+    "matplotlib>=3.5",
+]
+
+[project.optional-dependencies]
+# Neither is needed for the usual work: the tests and distributions are implemented with NumPy alone.
+pandas = ["pandas>=1.3"]          # DataFrames in and out, .xlsx and .parquet files
+scipy = ["scipy>=1.7"]            # expost.shapiro, and Nemenyi critical values beyond the built-in table
+all = ["pandas>=1.3", "scipy>=1.7"]
+test = ["pandas>=1.3", "scipy>=1.7", "pillow"]
+
+[project.scripts]
+expost = "expost.cli:main"
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+
+[tool.setuptools.packages.find]
+where = ["src"]

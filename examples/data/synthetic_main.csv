@@ -1,0 +1,76 @@
+method,dataset,seed,rare_error,normal_error
+Baseline,Dataset A,1,41.932,14.202
+Method A,Dataset A,1,39.958,13.995
+Method B,Dataset A,1,39.335,14.141
+Method C,Dataset A,1,38.633,13.962
+Ours,Dataset A,1,36.776,14.224
+Baseline,Dataset A,2,41.45,14.091
+Method A,Dataset A,2,39.077,13.949
+Method B,Dataset A,2,39.135,13.914
+Method C,Dataset A,2,39.031,13.823
+Ours,Dataset A,2,36.875,14.225
+Baseline,Dataset A,3,41.876,14.115
+Method A,Dataset A,3,39.989,14.14
+Method B,Dataset A,3,39.204,13.917
+Method C,Dataset A,3,39.257,14.017
+Ours,Dataset A,3,36.787,14.124
+Baseline,Dataset A,4,41.497,14.133
+Method A,Dataset A,4,39.045,14.097
+Method B,Dataset A,4,39.091,14.03
+Method C,Dataset A,4,38.395,13.997
+Ours,Dataset A,4,36.394,14.384
+Baseline,Dataset A,5,42.284,13.995
+Method A,Dataset A,5,40.132,13.936
+Method B,Dataset A,5,39.721,14.013
+Method C,Dataset A,5,39.168,14.129
+Ours,Dataset A,5,37.611,14.123
+Baseline,Dataset B,1,35.769,13.035
+Method A,Dataset B,1,34.178,12.916
+Method B,Dataset B,1,33.056,13.065
+Method C,Dataset B,1,32.93,13.032
+Ours,Dataset B,1,31.43,13.026
+Baseline,Dataset B,2,35.847,13.007
+Method A,Dataset B,2,33.081,13.115
+Method B,Dataset B,2,32.694,13.126
+Method C,Dataset B,2,32.489,12.947
+Ours,Dataset B,2,30.656,13.178
+Baseline,Dataset B,3,35.595,13.142
+Method A,Dataset B,3,33.706,12.999
+Method B,Dataset B,3,33.332,13.006
+Method C,Dataset B,3,33.272,12.887
+Ours,Dataset B,3,31.023,13.198
+Baseline,Dataset B,4,35.908,13.035
+Method A,Dataset B,4,34.31,13.037
+Method B,Dataset B,4,33.563,13.186
+Method C,Dataset B,4,33.296,13.209
+Ours,Dataset B,4,31.461,13.296
+Baseline,Dataset B,5,35.931,13.054
+Method A,Dataset B,5,32.711,13.051
+Method B,Dataset B,5,32.879,12.972
+Method C,Dataset B,5,32.329,13.006
+Ours,Dataset B,5,30.433,13.17
+Baseline,Dataset C,1,40.138,13.7
+Method A,Dataset C,1,37.935,13.642
+Method B,Dataset C,1,36.709,13.48
+Method C,Dataset C,1,37.576,13.733
+Ours,Dataset C,1,35.202,13.837
+Baseline,Dataset C,2,39.922,13.636
+Method A,Dataset C,2,37.709,13.609
+Method B,Dataset C,2,37.347,13.421
+Method C,Dataset C,2,36.352,13.522
+Ours,Dataset C,2,35.15,13.827
+Baseline,Dataset C,3,38.794,13.663
+Method A,Dataset C,3,36.244,13.581
+Method B,Dataset C,3,35.814,13.445
+Method C,Dataset C,3,35.286,13.705
+Ours,Dataset C,3,33.611,13.651
+Baseline,Dataset C,4,39.346,13.488
+Method A,Dataset C,4,36.937,13.493
+Method B,Dataset C,4,37.13,13.65
+Method C,Dataset C,4,36.918,13.55
+Ours,Dataset C,4,34.472,13.805
+Baseline,Dataset C,5,38.496,13.494
+Method A,Dataset C,5,36.942,13.513
+Method B,Dataset C,5,36.229,13.547
+Method C,Dataset C,5,36.314,13.574
+Ours,Dataset C,5,33.701,13.649

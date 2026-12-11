@@ -1,0 +1,217 @@
+method,dataset,seed,accuracy
+Method A,D01,1,0.6736
+Method A,D01,2,0.7009
+Method A,D01,3,0.6718
+Method B,D01,1,0.6972
+Method B,D01,2,0.7102
+Method B,D01,3,0.7191
+Method C,D01,1,0.7364
+Method C,D01,2,0.7488
+Method C,D01,3,0.7413
+Method D,D01,1,0.7622
+Method D,D01,2,0.7723
+Method D,D01,3,0.768
+Method E,D01,1,0.7511
+Method E,D01,2,0.7459
+Method E,D01,3,0.7464
+Ours,D01,1,0.781
+Ours,D01,2,0.7704
+Ours,D01,3,0.7786
+Method A,D02,1,0.6983
+Method A,D02,2,0.6917
+Method A,D02,3,0.7113
+Method B,D02,1,0.7227
+Method B,D02,2,0.7192
+Method B,D02,3,0.7328
+Method C,D02,1,0.7473
+Method C,D02,2,0.7472
+Method C,D02,3,0.7615
+Method D,D02,1,0.7888
+Method D,D02,2,0.7704
+Method D,D02,3,0.7585
+Method E,D02,1,0.7375
+Method E,D02,2,0.7461
+Method E,D02,3,0.7512
+Ours,D02,1,0.7838
+Ours,D02,2,0.7681
+Ours,D02,3,0.7834
+Method A,D03,1,0.832
+Method A,D03,2,0.8201
+Method A,D03,3,0.8296
+Method B,D03,1,0.8633
+Method B,D03,2,0.833
+Method B,D03,3,0.8699
+Method C,D03,1,0.8927
+Method C,D03,2,0.8845
+Method C,D03,3,0.867
+Method D,D03,1,0.8737
+Method D,D03,2,0.8868
+Method D,D03,3,0.8968
+Method E,D03,1,0.8614
+Method E,D03,2,0.8743
+Method E,D03,3,0.8445
+Ours,D03,1,0.9198
+Ours,D03,2,0.8982
+Ours,D03,3,0.8999
+Method A,D04,1,0.7917
+Method A,D04,2,0.7804
+Method A,D04,3,0.7841
+Method B,D04,1,0.8018
+Method B,D04,2,0.8123
+Method B,D04,3,0.8357
+Method C,D04,1,0.8319
+Method C,D04,2,0.8565
+Method C,D04,3,0.8412
+Method D,D04,1,0.8625
+Method D,D04,2,0.8617
+Method D,D04,3,0.846
+Method E,D04,1,0.8267
+Method E,D04,2,0.8399
+Method E,D04,3,0.8396
+Ours,D04,1,0.8716
+Ours,D04,2,0.8765
+Ours,D04,3,0.8605
+Method A,D05,1,0.7955
+Method A,D05,2,0.8199
+Method A,D05,3,0.7961
+Method B,D05,1,0.8336
+Method B,D05,2,0.8584
+Method B,D05,3,0.8487
+Method C,D05,1,0.8836
+Method C,D05,2,0.8665
+Method C,D05,3,0.851
+Method D,D05,1,0.8757
+Method D,D05,2,0.8825
+Method D,D05,3,0.8859
+Method E,D05,1,0.8595
+Method E,D05,2,0.8651
+Method E,D05,3,0.8399
+Ours,D05,1,0.8781
+Ours,D05,2,0.8875
+Ours,D05,3,0.8788
+Method A,D06,1,0.7798
+Method A,D06,2,0.7743
+Method A,D06,3,0.7415
+Method B,D06,1,0.7839
+Method B,D06,2,0.793
+Method B,D06,3,0.7795
+Method C,D06,1,0.8333
+Method C,D06,2,0.8388
+Method C,D06,3,0.814
+Method D,D06,1,0.8282
+Method D,D06,2,0.8276
+Method D,D06,3,0.8392
+Method E,D06,1,0.8181
+Method E,D06,2,0.8134
+Method E,D06,3,0.8014
+Ours,D06,1,0.8489
+Ours,D06,2,0.8373
+Ours,D06,3,0.8531
+Method A,D07,1,0.6304
+Method A,D07,2,0.6025
+Method A,D07,3,0.6087
+Method B,D07,1,0.6541
+Method B,D07,2,0.6482
+Method B,D07,3,0.6365
+Method C,D07,1,0.6678
+Method C,D07,2,0.6614
+Method C,D07,3,0.6792
+Method D,D07,1,0.6786
+Method D,D07,2,0.6686
+Method D,D07,3,0.6873
+Method E,D07,1,0.6474
+Method E,D07,2,0.6624
+Method E,D07,3,0.6491
+Ours,D07,1,0.6964
+Ours,D07,2,0.659
+Ours,D07,3,0.6757
+Method A,D08,1,0.7108
+Method A,D08,2,0.7239
+Method A,D08,3,0.6998
+Method B,D08,1,0.7474
+Method B,D08,2,0.7514
+Method B,D08,3,0.7461
+Method C,D08,1,0.7815
+Method C,D08,2,0.7755
+Method C,D08,3,0.7432
+Method D,D08,1,0.7964
+Method D,D08,2,0.7868
+Method D,D08,3,0.766
+Method E,D08,1,0.7656
+Method E,D08,2,0.7722
+Method E,D08,3,0.7568
+Ours,D08,1,0.794
+Ours,D08,2,0.7899
+Ours,D08,3,0.8061
+Method A,D09,1,0.8379
+Method A,D09,2,0.8183
+Method A,D09,3,0.8316
+Method B,D09,1,0.8402
+Method B,D09,2,0.8704
+Method B,D09,3,0.8428
+Method C,D09,1,0.88
+Method C,D09,2,0.9038
+Method C,D09,3,0.8787
+Method D,D09,1,0.9092
+Method D,D09,2,0.8961
+Method D,D09,3,0.8882
+Method E,D09,1,0.8654
+Method E,D09,2,0.8643
+Method E,D09,3,0.8817
+Ours,D09,1,0.912
+Ours,D09,2,0.8871
+Ours,D09,3,0.9009
+Method A,D10,1,0.6244
+Method A,D10,2,0.6019
+Method A,D10,3,0.6244
+Method B,D10,1,0.6516
+Method B,D10,2,0.6592
+Method B,D10,3,0.6308
+Method C,D10,1,0.673
+Method C,D10,2,0.6701
+Method C,D10,3,0.6566
+Method D,D10,1,0.6918
+Method D,D10,2,0.6917
+Method D,D10,3,0.6846
+Method E,D10,1,0.6652
+Method E,D10,2,0.6495
+Method E,D10,3,0.6495
+Ours,D10,1,0.7023
+Ours,D10,2,0.7089
+Ours,D10,3,0.71
+Method A,D11,1,0.6364
+Method A,D11,2,0.6325
+Method A,D11,3,0.6103
+Method B,D11,1,0.6404
+Method B,D11,2,0.6559
+Method B,D11,3,0.6578
+Method C,D11,1,0.6964
+Method C,D11,2,0.6715
+Method C,D11,3,0.6849
+Method D,D11,1,0.7011
+Method D,D11,2,0.7155
+Method D,D11,3,0.6986
+Method E,D11,1,0.6684
+Method E,D11,2,0.675
+Method E,D11,3,0.6804
+Ours,D11,1,0.7007
+Ours,D11,2,0.7008
+Ours,D11,3,0.6916
+Method A,D12,1,0.6796
+Method A,D12,2,0.6645
+Method A,D12,3,0.6454
+Method B,D12,1,0.6912
+Method B,D12,2,0.6905
+Method B,D12,3,0.6708
+Method C,D12,1,0.7305
+Method C,D12,2,0.7368
+Method C,D12,3,0.7178
+Method D,D12,1,0.7421
+Method D,D12,2,0.7196
+Method D,D12,3,0.7547
+Method E,D12,1,0.7156
+Method E,D12,2,0.7078
+Method E,D12,3,0.7272
+Ours,D12,1,0.756
+Ours,D12,2,0.7346
+Ours,D12,3,0.7479

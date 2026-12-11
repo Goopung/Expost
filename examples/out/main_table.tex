@@ -1,0 +1,17 @@
+\begin{table}[t]
+\centering\small
+\begin{tabular}{@{}l cc cc cc@{}}
+\toprule
+ & \multicolumn{2}{c}{Dataset A} & \multicolumn{2}{c}{Dataset B} & \multicolumn{2}{c}{Dataset C}\\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(l){6-7}
+Method & rare\_error & normal\_error & rare\_error & normal\_error & rare\_error & normal\_error\\
+\midrule
+Baseline & 41.81{\scriptsize$\,\pm\,$0.34} & 14.11{\scriptsize$\,\pm\,$0.08} & 35.81{\scriptsize$\,\pm\,$0.14} & \underline{13.05{\scriptsize$\,\pm\,$0.05}} & 39.34{\scriptsize$\,\pm\,$0.70} & 13.60{\scriptsize$\,\pm\,$0.10}\\
+Method A & 39.64{\scriptsize$\,\pm\,$0.53} & 14.02{\scriptsize$\,\pm\,$0.09} & 33.60{\scriptsize$\,\pm\,$0.69} & \textbf{13.02{\scriptsize$\,\pm\,$0.07}} & 37.15{\scriptsize$\,\pm\,$0.68} & \underline{13.57{\scriptsize$\,\pm\,$0.06}}\\
+Method B & 39.30{\scriptsize$\,\pm\,$0.25} & \underline{14.00{\scriptsize$\,\pm\,$0.09}} & 33.10{\scriptsize$\,\pm\,$0.35} & 13.07{\scriptsize$\,\pm\,$0.09} & 36.65{\scriptsize$\,\pm\,$0.63} & \textbf{13.51{\scriptsize$\,\pm\,$0.09}}\\
+Method C & \underline{38.90{\scriptsize$\,\pm\,$0.37}} & \textbf{13.99{\scriptsize$\,\pm\,$0.11}} & \underline{32.86{\scriptsize$\,\pm\,$0.44}} & \textbf{13.02{\scriptsize$\,\pm\,$0.12}} & \underline{36.49{\scriptsize$\,\pm\,$0.85}} & 13.62{\scriptsize$\,\pm\,$0.10}\\
+Ours & \textbf{36.89{\scriptsize$\,\pm\,$0.44}}$^{***}$ & 14.22{\scriptsize$\,\pm\,$0.11} & \textbf{31.00{\scriptsize$\,\pm\,$0.46}}$^{***}$ & 13.17{\scriptsize$\,\pm\,$0.10} & \textbf{34.43{\scriptsize$\,\pm\,$0.76}}$^{**}$ & 13.75{\scriptsize$\,\pm\,$0.10}\\
+\bottomrule
+\end{tabular}
+\caption{Mean $\pm$ standard deviation over 5 runs; lower is better. Best result per column in bold, second best underlined. *, **, ***: Ours better than the strongest other method of the column at $p<$0.05, 0.01, 0.001 (paired t-test (two-sided), one comparison per group and metric, p-values not corrected for multiple comparisons).}
+\end{table}
