@@ -1,4 +1,4 @@
-# expost
+# Expost
 
 **From experiment results to the tables and figures of a paper.**
 
