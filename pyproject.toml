@@ -38,6 +38,13 @@ scipy = ["scipy>=1.7"]            # expost.shapiro, and Nemenyi critical values 
 all = ["pandas>=1.3", "scipy>=1.7"]
 test = ["pandas>=1.3", "scipy>=1.7", "pillow"]
 
+[project.urls]
+Homepage = "https://github.com/Goopung/Expost"
+Repository = "https://github.com/Goopung/Expost"
+Documentation = "https://github.com/Goopung/Expost#readme"
+Issues = "https://github.com/Goopung/Expost/issues"
+Changelog = "https://github.com/Goopung/Expost/blob/main/CHANGELOG.md"
+
 [project.scripts]
 expost = "expost.cli:main"
 
